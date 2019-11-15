@@ -1,0 +1,1 @@
+Esta es la lista de software y pasos de instalacion.
